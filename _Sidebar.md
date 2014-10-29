@@ -1,7 +1,7 @@
 **[[Home]]**
 
 * [[About]]
-* [[Why\?]]
+* [[Why?]]
 * [[Main-features]]
 * [[Todos]]
 

@@ -2,15 +2,15 @@
 
 * [[About]]
 * [[Why?]]
-* [[Main-features]]
+* [[Main features|Features]]
 * [[Todos]]
 
 **[[Install]]**
 
 * [[Requirements]]
 * [[Install]]
-    + [[Manual-Installation]]
-    + [[PyPI-Installation,-the-Python-Package-Index]]
+    + [[Manual Installation|Install-manual]]
+    + [[PyPI Installation, the Python Package Index|Install-pip]]
 
 **[[Getting-Started]]**
 

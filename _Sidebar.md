@@ -1,7 +1,6 @@
 **[[Home]]**
 
 * [[About]]
-* [[Why?]]
 * [[Main features|Features]]
 * [[Todos]]
 

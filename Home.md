@@ -2,6 +2,13 @@
 
 A very simple and stupid (KISS) presentation maker based on simple markdown syntax producing high quality first-class html/css presentation with great support for scientific contents.
 
+#### Motivations and Examples
+
+| Motivations | Examples                        |
+|-------------|---------------------------------|
+| [[About]]   | [[A Taste of MaTiSSe.py|Taste]] |
+
+#### Main Topics
 
 | Install                                                     | Getting Started                     | MaTiSSe.py flavored markdown syntax                  | Themes, themes over and over again                  |
 |-------------------------------------------------------------|-------------------------------------|------------------------------------------------------|-----------------------------------------------------|

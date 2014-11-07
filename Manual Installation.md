@@ -32,4 +32,4 @@ git clone https://github.com/szaghi/MaTiSSe
 ``` 
 Alternatively, you can directly download a release from GitHub server:
 + [Release page](https://github.com/szaghi/MaTiSSe/releases);
-+ [Direct downloads](https://github.com/szaghi/MaTiSSe#versions).
++ [Direct downloads](https://github.com/szaghi/MaTiSSe) from main README.md versions hystory.

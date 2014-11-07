@@ -31,7 +31,7 @@
   + [[Titlepage]] 
   + [[Including external files]] 
 * [[Theming: defining the presentation theme]]
-  + [[Presentationl-level Theme]] 
+  + [[Presentation-level Theme]] 
   + [[Slide-level Theme]] 
   + [[Theme Examples]] 
     + [[Sapienza Theme]]

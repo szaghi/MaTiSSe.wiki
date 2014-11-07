@@ -43,3 +43,4 @@ metadata   = [['slidetitle','font-size:160%;']]
 ---endtheme_slide_header_4 
 ``` 
  
+![](./images/montpellier.png)

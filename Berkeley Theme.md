@@ -23,4 +23,4 @@ metadata   = [['title','font-weight:bold;font-variant:small-caps;font-size:105%;
 ---endtheme_slide_sidebar_1 
 ``` 
  
-
+![](./images/berkeley.png)

@@ -24,3 +24,4 @@ metadata   = [['toc','font-size:120%;text-align:right;line-height:500%;padding:3
 ---endtheme_slide_sidebar_1 
 ```
  
+![](./images/bergen.png)

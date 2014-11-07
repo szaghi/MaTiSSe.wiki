@@ -24,3 +24,4 @@ metadata   = [['authors_short','float:left;height:100%;width:20%;padding:1% 2%;b
 ---endtheme_slide_footer_1  
 ```
  
+![](./images/madrid.png)

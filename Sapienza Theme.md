@@ -38,3 +38,4 @@ metadata   = [['title','padding:0 1%;'],                           &&
 
 Note the definition of footer 1: it is used just to mimic the *step* layout of Sapienza footer. This one exceptional case where it is useful to manually set the footer width (that is generally left to the default 100% value).
  
+![](./images/sapienza.png)

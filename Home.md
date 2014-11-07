@@ -10,6 +10,6 @@ A very simple and stupid (KISS) presentation maker based on simple `markdown` sy
 
 #### Main Topics
 
-| Install     | Getting Started     | MaTiSSe.py flavored markdown syntax                 | Themes, themes over and over again                  |
-|-------------|---------------------|-----------------------------------------------------|-----------------------------------------------------|
-| [[Install]] | [[Getting-Started]] | [[MaTiSSe.py flavored markdown syntax|Flavored-md]] |[[Theming: defining the presentation theme|Theming]] |
+| Install     | Getting Started     | MaTiSSe.py flavored markdown syntax     | Themes, themes over and over again          |
+|-------------|---------------------|-----------------------------------------|---------------------------------------------|
+| [[Install]] | [[Getting-Started]] | [[MaTiSSe.py flavored markdown syntax]] |[[Theming: defining the presentation theme]] |

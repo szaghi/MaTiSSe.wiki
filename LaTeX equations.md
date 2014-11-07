@@ -14,3 +14,4 @@ x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
 $$
 ```
 The equations into the HTML output will be rendered correctly by means of MathJax engine. 
+![first_talk](./images/latexeq.png)

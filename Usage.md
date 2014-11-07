@@ -58,6 +58,6 @@ Note that MaTiSSe.py is tested with google Chrome browser (indeed with Chromium)
 
 The command line arguments should be auto-explicative. The most complex step is to understand how to write a presentation by means of the MaTiSSe.py flavored markdown syntax. 
 
-| Getting Started     | MaTiSSe.py flavored markdown syntax                 | Themes, themes over and over again                  |
-|---------------------|-----------------------------------------------------|-----------------------------------------------------|
-| [[Getting-Started]] | [[MaTiSSe.py flavored markdown syntax|Flavored-md]] |[[Theming: defining the presentation theme|Theming]] |
+| Getting Started     | MaTiSSe.py flavored markdown syntax     | Themes, themes over and over again          |
+|---------------------|-----------------------------------------|---------------------------------------------|
+| [[Getting-Started]] | [[MaTiSSe.py flavored markdown syntax]] |[[Theming: defining the presentation theme]] |

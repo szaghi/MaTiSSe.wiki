@@ -4,5 +4,5 @@ Before the installation you must check the [[requirements|Requirements]] for run
 
 To install MaTiSSe.py there are 2 possibilities:
 
-1. [[Manual Installation|Install-manual]];
-2. [[PyPI Installation, the Python Package Index|Install-pip]].
+1. [[Manual Installation]];
+2. [[PyPI Installation, the Python Package Index]].

@@ -1,4 +1,4 @@
-As aforementioned, MaTiSSe.py is a command line tool that parses markdown (extended) sources and generates HTML presentation. How to write your markdown sources is documented in the [[MaTiSSe.py flavored markdown syntax|Flavored-md]] section. Here some quick examples on using MaTiSSe.py are reported.
+As aforementioned, MaTiSSe.py is a command line tool that parses markdown (extended) sources and generates HTML presentation. How to write your markdown sources is documented in the [[MaTiSSe.py flavored markdown syntax]] section. Here some quick examples on using MaTiSSe.py are reported.
 
 The basic usage is:
 ```bash
@@ -10,6 +10,6 @@ chromium index.html
 ```
 Note that MaTiSSe.py is tested with google Chrome browser (indeed with Chromium), but all other recent browser supporting html/css and javascripts should work.
 
-| Quick and Dirty Examples | Running MaTiSSe.py |
-|--------------------------|--------------------|
-| [[Lightning Examples|Lightning-examples]] | [[Command line options|Command-line-options]] |
+| Quick and Dirty Examples | Running MaTiSSe.py       |
+|--------------------------|--------------------------|
+| [[Lightning examples]]   | [[Command line options]] |

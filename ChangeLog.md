@@ -1,5 +1,21 @@
 # Change Log
 
+## [Unreleased](https://github.com/szaghi/MaTiSSe/tree/HEAD)
+
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.2.0...HEAD)
+
+**Implemented enhancements:**
+
+- Box caption position [\#25](https://github.com/szaghi/MaTiSSe/issues/25)
+
+## [v0.2.0](https://github.com/szaghi/MaTiSSe/tree/v0.2.0) (2015-06-16)
+
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.1.1...v0.2.0)
+
+**Merged pull requests:**
+
+- Add a Gitter chat badge to README.md [\#23](https://github.com/szaghi/MaTiSSe/pull/23) ([gitter-badger](https://github.com/gitter-badger))
+
 ## [v0.1.1](https://github.com/szaghi/MaTiSSe/tree/v0.1.1) (2015-04-29)
 
 [Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.1.0...v0.1.1)
@@ -15,8 +31,6 @@
 - Include external md files exploit serious bug [\#16](https://github.com/szaghi/MaTiSSe/issues/16)
 
 - Titlepage reset boxes \(note, figure, table...\) theme! [\#15](https://github.com/szaghi/MaTiSSe/issues/15)
-
-- Example for title slide [\#13](https://github.com/szaghi/MaTiSSe/issues/13)
 
 ## [v0.1.0](https://github.com/szaghi/MaTiSSe/tree/v0.1.0) (2015-04-29)
 

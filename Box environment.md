@@ -1,4 +1,4 @@
-One of the environments provided by MaTiSSe.py is a generic *box*. 
+One of the environments provided by MaTiSSe.py is a generic *box*.
 
 It is designed to contains any contents you want to be rendered with a different theme with respect other paragraph. The syntax is the following:
 
@@ -32,4 +32,34 @@ $endbox
 ```
 This example defines a box having a grey background with white colored text. The caption has a 90% (with respect the slide content font-size) font-size, whereas the box contents itself has a 120% font-size.
 
-Note that the themes of box environments can be defined, as all other theme elements, once for all into the preamble in order to not have to repeat the styling options for each box. The syntax for defining the boxes styles is commented into the theming section in the following. 
+Note that the themes of box environments can be defined, as all other theme elements, once for all into the preamble in order to not have to repeat the styling options for each box. The syntax for defining the boxes styles is commented into the theming section in the following.
+
+### Caption positioning
+
+The `box` environment offer the possibility to customize the position of the eventual caption. Two position are allowed:
+
+1. **TOP**: the caption is positioned before (above) the box contents;
+1. **BOTTOM**:  the caption is positioned after (below) the box contents.
+
+To specify position of the caption you must use the `[caption_options]` tag:
+
+```md
+$box
+$caption[...;position : TOP;...]{Your caption}
+$content...
+$endbox
+```
+
+The syntax is `position any_number_of_spaces : any_number_of_spaces (TOP|BOTTOM) eventual_;`. Note that the position value, top or bottom, is **case sensitive** and must be **upper** case: this is because such positioning syntax is not valid CSS syntax, thus the uppercase is used to pointing this out. After the position has been obtained, the positioning value is purged from the CSS caption options for non polluting the final HTML. It is also worth mentioning that the is wrong positioning value is inserted (or not set at all) the caption is positioned in the bottom position without any warning message.
+
+The following is a complete example:
+
+ ```md
+### Box environment example with caption in custom position
+
+$box
+$style[background:rgb(100,100,100);]
+$caption(Mybox)[font-size:90%;color:white;position: TOP;]{An example of a generic Box with TOP caption}
+$content[font-size:120%;color:white;]{This box has a grey background with white colored text. The caption has a 90% (with respect the slide content font-size) font-size, whereas the box contents itself has a 120% font-size.}
+$endbox
+```

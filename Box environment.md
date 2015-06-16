@@ -63,3 +63,13 @@ $caption(Mybox)[font-size:90%;color:white;position: TOP;]{An example of a generi
 $content[font-size:120%;color:white;]{This box has a grey background with white colored text. The caption has a 90% (with respect the slide content font-size) font-size, whereas the box contents itself has a 120% font-size.}
 $endbox
 ```
+
+### Box Contents
+
+The box contents can be any valid markdown sources. In particular:
+
++ lists (bullets items, enumerations...);
++ font styling (**bold**, *emph*...);
++ headings (from 4-th to 6-th, the first 3 are reserved for MaTiSSe.py).
+
+This feature is propagated to also note environment, but it is inhibited for figure and tables ones.

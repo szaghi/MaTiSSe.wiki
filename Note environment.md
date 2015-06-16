@@ -1,4 +1,4 @@
-The *note* environment is a subclass of box one that is specialized for rendering notes. 
+The *note* environment is a subclass of box one that is specialized for rendering notes.
 
 The syntax is the following:
 ```md
@@ -26,4 +26,12 @@ Note
 a slide has always one *content* element whereas, *headers*, *footers* and *sidebars* are optional.
 ```
 
-Note that, as all other box subclass, the themes of note environments can be defined once for all into the preamble in order to not have to repeat the styling options for each note. The syntax for defining the notes styles is commented into the theming section in the following. 
+Note that, as all other box subclass, the themes of note environments can be defined once for all into the preamble in order to not have to repeat the styling options for each note. The syntax for defining the notes styles is commented into the theming section in the following.
+
+### Note Contents
+
+The note contents can be any valid markdown sources. In particular:
+
++ lists (bullets items, enumerations...);
++ font styling (**bold**, *emph*...);
++ headings (from 4-th to 6-th, the first 3 are reserved for MaTiSSe.py).

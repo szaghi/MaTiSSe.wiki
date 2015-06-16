@@ -2,7 +2,15 @@
 
 ## [Unreleased](https://github.com/szaghi/MaTiSSe/tree/HEAD)
 
-[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.2.0...HEAD)
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.3.0...HEAD)
+
+**Closed issues:**
+
+- List in box environment [\#26](https://github.com/szaghi/MaTiSSe/issues/26)
+
+## [v0.3.0](https://github.com/szaghi/MaTiSSe/tree/v0.3.0) (2015-06-16)
+
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.2.0...v0.3.0)
 
 **Implemented enhancements:**
 
@@ -31,6 +39,8 @@
 - Include external md files exploit serious bug [\#16](https://github.com/szaghi/MaTiSSe/issues/16)
 
 - Titlepage reset boxes \(note, figure, table...\) theme! [\#15](https://github.com/szaghi/MaTiSSe/issues/15)
+
+- Example for title slide [\#13](https://github.com/szaghi/MaTiSSe/issues/13)
 
 ## [v0.1.0](https://github.com/szaghi/MaTiSSe/tree/v0.1.0) (2015-04-29)
 

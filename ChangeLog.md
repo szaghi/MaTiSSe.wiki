@@ -1,10 +1,12 @@
 # Change Log
 
-## [Unreleased](https://github.com/szaghi/MaTiSSe/tree/HEAD)
+## [v0.3.1](https://github.com/szaghi/MaTiSSe/tree/v0.3.1) (2015-06-17)
 
-[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.3.0...HEAD)
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v0.3.0...v0.3.1)
 
 **Closed issues:**
+
+- LaTeX equations in boxes [\#28](https://github.com/szaghi/MaTiSSe/issues/28)
 
 - List in box environment [\#26](https://github.com/szaghi/MaTiSSe/issues/26)
 

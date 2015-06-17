@@ -72,4 +72,6 @@ The box contents can be any valid markdown sources. In particular:
 + font styling (**bold**, *emph*...);
 + headings (from 4-th to 6-th, the first 3 are reserved for MaTiSSe.py).
 
+Moreover, the contents fully support LaTeX equations.
+
 This feature is propagated to also note environment, but it is inhibited for figure and tables ones.

@@ -35,3 +35,5 @@ The note contents can be any valid markdown sources. In particular:
 + lists (bullets items, enumerations...);
 + font styling (**bold**, *emph*...);
 + headings (from 4-th to 6-th, the first 3 are reserved for MaTiSSe.py).
+
+Moreover, the contents fully support LaTeX equations.

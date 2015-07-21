@@ -1,5 +1,12 @@
 # Change Log
 
+## [v1.2.1](https://github.com/szaghi/MaTiSSe/tree/v1.2.1) (2015-07-21)
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.0...v1.2.1)
+
+**Implemented enhancements:**
+
+- Restore builtin theme [\#37](https://github.com/szaghi/MaTiSSe/issues/37)
+
 ## [v1.2.0](https://github.com/szaghi/MaTiSSe/tree/v1.2.0) (2015-07-20)
 [Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.1.1...v1.2.0)
 

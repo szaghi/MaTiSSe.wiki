@@ -1,5 +1,20 @@
 # Change Log
 
+## [Unreleased](https://github.com/szaghi/MaTiSSe/tree/HEAD)
+
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.2...HEAD)
+
+**Implemented enhancements:**
+
+- Restore sample skeleton generation [\#38](https://github.com/szaghi/MaTiSSe/issues/38)
+
+## [v1.2.2](https://github.com/szaghi/MaTiSSe/tree/v1.2.2) (2015-07-21)
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.1...v1.2.2)
+
+**Closed issues:**
+
+- Wrong figures-tables enumeration [\#34](https://github.com/szaghi/MaTiSSe/issues/34)
+
 ## [v1.2.1](https://github.com/szaghi/MaTiSSe/tree/v1.2.1) (2015-07-21)
 [Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.0...v1.2.1)
 

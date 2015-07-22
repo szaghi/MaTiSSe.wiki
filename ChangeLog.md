@@ -1,12 +1,12 @@
 # Change Log
 
-## [Unreleased](https://github.com/szaghi/MaTiSSe/tree/HEAD)
-
-[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.2...HEAD)
+## [v1.3.0](https://github.com/szaghi/MaTiSSe/tree/v1.3.0) (2015-07-22)
+[Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.2...v1.3.0)
 
 **Implemented enhancements:**
 
 - Restore sample skeleton generation [\#38](https://github.com/szaghi/MaTiSSe/issues/38)
+- Support PDF output [\#8](https://github.com/szaghi/MaTiSSe/issues/8)
 
 ## [v1.2.2](https://github.com/szaghi/MaTiSSe/tree/v1.2.2) (2015-07-21)
 [Full Changelog](https://github.com/szaghi/MaTiSSe/compare/v1.2.1...v1.2.2)
